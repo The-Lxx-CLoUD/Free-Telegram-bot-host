@@ -1,9 +1,3 @@
-
-jdbdhdj
-djdjjd
-d
-
-
 <p align="center">
   <i>⚡ Free Telegram Bot Host. (3 methods) ⚡</i>
 </p>
